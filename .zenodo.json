@@ -1,0 +1,15 @@
+{
+  "title": "Quantum Measurement in Practice: TES Readout, Calibration and Hybrid Control",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "creators": [
+    {
+      "name": "Weis, Aaron Michael",
+      "orcid": "0009-0002-1906-148X"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-07",
+  "license": "cc-by-4.0",
+  "description": "A research synthesis distinguishing published experiments, retained author computational studies and proposed integrations. No new integrated hardware demonstration, quantum advantage or NIST/COQI partnership is claimed."
+}

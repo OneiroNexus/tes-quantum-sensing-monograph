@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="504" height="535" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 535" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="535"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-535)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="465" width="280" height="57" rx="3" ry="3" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="11" y="504" style="font-family: Bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,1008) scale(1,-1)">TES and operating state</text>
+			<text x="11" y="488" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,976) scale(1,-1)">Absorber, thermal links, bias and deposited energy</text>
+			<rect x="0" y="375" width="280" height="57" rx="3" ry="3" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="11" y="414" style="font-family: Bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,828) scale(1,-1)">SQUID and multiplexed readout</text>
+			<text x="11" y="398" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,796) scale(1,-1)">Shared components, resonators and warm electronics</text>
+			<rect x="0" y="285" width="280" height="57" rx="3" ry="3" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="11" y="324" style="font-family: Bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,648) scale(1,-1)">Waveforms and physical timestamps</text>
+			<text x="11" y="308" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,616) scale(1,-1)">Channel maps, acquisition conditions and raw record</text>
+			<rect x="0" y="195" width="280" height="57" rx="3" ry="3" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="11" y="234" style="font-family: Bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,468) scale(1,-1)">Reconstruction and calibration states</text>
+			<text x="11" y="218" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,436) scale(1,-1)">Noise model, pulse selection, reference lines</text>
+			<rect x="0" y="105" width="280" height="57" rx="3" ry="3" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="11" y="144" style="font-family: Bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,288) scale(1,-1)">Accepted measurement and uncertainty</text>
+			<text x="11" y="128" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,256) scale(1,-1)">Events or detector-time under a stated quality rule</text>
+			<path d="M 140,465 L 140,432 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="140 432, 142.3971 436.3879, 137.6029 436.3879" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,21%,29%); fill-rule: evenodd;"/>
+			<path d="M 140,375 L 140,342 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="140 342, 142.3971 346.3879, 137.6029 346.3879" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,21%,29%); fill-rule: evenodd;"/>
+			<path d="M 140,285 L 140,252 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="140 252, 142.3971 256.3879, 137.6029 256.3879" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,21%,29%); fill-rule: evenodd;"/>
+			<path d="M 140,195 L 140,162 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="140 162, 142.3971 166.3879, 137.6029 166.3879" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,21%,29%); fill-rule: evenodd;"/>
+			<rect x="330" y="277" width="166" height="69" rx="3" ry="3" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="341" y="328" style="font-family: Bold; font-size: 10px;fill: rgb(60%,36%,7%); stroke:none;" transform="translate(0,656) scale(1,-1)">Monitor and diagnosis</text>
+			<text x="341" y="312" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,624) scale(1,-1)">Conventional baseline or candidate</text>
+			<text x="341" y="301" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,602) scale(1,-1)">statistic</text>
+			<rect x="330" y="170" width="166" height="69" rx="3" ry="3" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="341" y="221" style="font-family: Bold; font-size: 10px;fill: rgb(60%,36%,7%); stroke:none;" transform="translate(0,442) scale(1,-1)">Decision and scope</text>
+			<text x="341" y="205" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,410) scale(1,-1)">Which action, channels and deadline?</text>
+			<rect x="330" y="63" width="166" height="69" rx="3" ry="3" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,96%); fill-rule: evenodd;"/>
+			<text x="341" y="114" style="font-family: Bold; font-size: 10px;fill: rgb(60%,36%,7%); stroke:none;" transform="translate(0,228) scale(1,-1)">Intervention and recovery</text>
+			<text x="341" y="98" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,196) scale(1,-1)">Physical outcome requires an</text>
+			<text x="341" y="87" style="font-family: Book; font-size: 8.8px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,174) scale(1,-1)">instrument experiment</text>
+			<path d="M 280,313 L 330,313 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="330 313, 325.6121 315.3971, 325.6121 310.6029" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,21%,29%); fill-rule: evenodd;"/>
+			<path d="M 413,277 L 413,239 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="413 239, 415.3971 243.3879, 410.6029 243.3879" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<path d="M 413,170 L 413,132 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="413 132, 415.3971 136.3879, 410.6029 136.3879" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<polyline points="496 97, 502 97, 502 500, 280 500" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 0.8; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<path d="M 298,500 L 280,500 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="280 500, 284.3879 497.6029, 284.3879 502.3971" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<text x="0" y="36" style="font-family: Book; font-size: 8.5px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,72) scale(1,-1)">Solid path: functions in the measurement chain. Dashed path: proposed action and recovery loop.</text>
+			<text x="0" y="19" style="font-family: Book; font-size: 8.5px;fill: rgb(31%,37%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">The diagram is a functional synthesis; it is not a measured integrated prototype.</text>
+		</g>
+	</g>
+</svg>
