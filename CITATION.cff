@@ -1,11 +1,23 @@
 cff-version: 1.2.0
-message: "Please cite this monograph using the metadata below."
-type: book
+message: "Please cite this edition of the book. See LICENSE for rights and earlier grants."
 title: "Quantum Measurement in Practice: TES Readout, Calibration and Hybrid Control"
-version: "1.0.0"
-date-released: 2026-12-07
+version: "1.0.1"
+date-released: 2026-12-16
+doi: "10.5281/zenodo.25309429"
+url: "https://doi.org/10.5281/zenodo.25309429"
 authors:
   - family-names: Weis
     given-names: Aaron Michael
     orcid: "https://orcid.org/0009-0002-1906-148X"
-license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "Quantum Measurement in Practice: TES Readout, Calibration and Hybrid Control"
+  authors:
+    - family-names: Weis
+      given-names: Aaron Michael
+      orcid: "https://orcid.org/0009-0002-1906-148X"
+  year: 2026
+  version: "1.0.1"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25309429"

@@ -8,8 +8,9 @@
       "orcid": "0009-0002-1906-148X"
     }
   ],
-  "version": "1.0.0",
-  "publication_date": "2026-12-07",
-  "license": "cc-by-4.0",
-  "description": "A research synthesis distinguishing published experiments, retained author computational studies and proposed integrations. No new integrated hardware demonstration, quantum advantage or NIST/COQI partnership is claimed."
+  "version": "1.0.1",
+  "publication_date": "2026-12-16",
+  "license": "other-closed",
+  "description": "A technical monograph on transition-edge sensors, from detector physics and multiplexed readout to calibration, monitoring and hybrid control. It separates published experiments from proposed integrations and computational studies. Version 1.0.1 clarifies rights and citation details. All rights reserved in new material. Previously licensed text and figures from 1.0.0 remain under CC BY 4.0. No separate software or private materials are licensed. See https://github.com/OneiroNexus/tes-quantum-sensing-monograph/blob/1.0.1/LICENSE.",
+  "access_right": "open"
 }

@@ -1,11 +1,21 @@
 # Quantum Measurement in Practice: TES Readout, Calibration and Hybrid Control
 
-Aaron Michael Weis. ORCID: https://orcid.org/0009-0002-1906-148X. Public research edition 1.0.0, prepared 7 December 2026 from the preserved reader manuscript.
+**Aaron Michael Weis** · [ORCID 0009-0002-1906-148X](https://orcid.org/0009-0002-1906-148X) · Edition 1.0.1 · 16 December 2026
 
-This edition changes publication-status wording and PDF metadata. TES references to retained author research are explicitly labeled unverified/unpublished where applicable. Scientific results, numerical tables, citation titles and proposed-versus-demonstrated limits remain as in the original reader edition. AI assisted the synthesis and the bounded public-readiness checks; no independent human scientific approval or new hardware experiment is claimed.
+[Read the 60-page monograph](tes-technical-monograph-v1.0.1.pdf) · [DOI 10.5281/zenodo.25309429](https://doi.org/10.5281/zenodo.25309429) · [Rights and reuse](LICENSE)
 
-The PDF and original author-directed vector figures are CC BY 4.0. Third-party publications, data, software, trademarks and quoted material retain their respective rights. References are citations, not a licence to redistribute the source corpus. This package comprises the reader PDF, original vector figures and citation/licence metadata.
+A technical monograph on transition-edge sensors, from detector physics and multiplexed readout to calibration, monitoring and hybrid control. It separates published experiments from proposed integrations and computational studies.
 
-COQI/NIST references describe public research and prospective evaluation opportunities. They do not establish endorsement, access, collaboration or measured Oneironexus hardware performance. Author-retained studies without public artifacts are not independently reproducible from this package.
+## Rights and reuse
 
-The original reader files remain unchanged. See the separate bounded review outside this public package for checks and limits. No DOI has been assigned by this staging step.
+© 2026 Aaron Michael Weis. **All rights reserved in the original revisions to this edition.** The earlier author-owned text and figures, including the two unchanged SVGs, remain available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [edition 1.0.0](https://doi.org/10.5281/zenodo.24946774) and the [full notice](LICENSE).
+
+The Game Sphere engine, source code, assets and private knowledge base are separate works. This monograph grants no rights in those works. Third-party rights, statutory exceptions and any separate licences remain in effect.
+
+## Edition history
+
+This edition clarifies rights and updates citation information. It preserves the scientific content, figures, pagination and evidence limits of the earlier edition. The author used AI assistance for synthesis and editorial checks. References to COQI and NIST imply no endorsement or partnership. Proposed integrations remain untested here.
+
+## Citation
+
+Weis, Aaron Michael (2026). *Quantum Measurement in Practice: TES Readout, Calibration and Hybrid Control* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25309429
